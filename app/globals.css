@@ -331,11 +331,10 @@
   .scroll-cue { bottom: 20px; left: 50%; }
   .shows-section { padding: 38px 0; }
   .shows-layout { grid-template-columns: 1fr; gap: 20px; }
-  .shows-intro { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 6px 12px; }
-  .shows-intro .section-title { grid-row: span 2; }
-  .shows-intro > p { grid-column: 2; max-width: 185px; margin: 0; font-size: .78rem; }
-  .shows-intro .demo-note { grid-column: 2; }
-  .shows-intro .text-link { grid-column: 1 / -1; margin-top: 8px; }
+  .shows-intro { display: flex; flex-direction: column; }
+  .shows-intro > p { max-width: none; margin: 10px 0 5px; font-size: .78rem; }
+  .shows-intro .demo-note { margin-bottom: 5px; }
+  .shows-intro .text-link { margin-top: 8px; }
   .section-title h2 { font-size: 2rem; }
   .show-list { grid-template-columns: 1fr; }
   .show-card { min-height: 115px; grid-template-columns: 56px 1fr; padding: 18px; }
